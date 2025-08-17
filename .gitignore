@@ -1,0 +1,7 @@
+# Pasta de dependências do Node.js
+node_modules
+
+
+# Vídeos e screenshots gerados pelo Cypress
+cypress/videos
+cypress/screenshots
