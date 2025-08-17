@@ -23,7 +23,7 @@ Você só precisa ter o **Node.js** instalado.
 
 1.  **Clone o projeto:**
     ```bash
-    git clone https://github.com/HiddenHeaven/CarlosGomes.git
+    git clone https://github.com/HiddenHeaven/ProjetoAccenture
     ```
 
 2.  **Acesse a pasta:**
